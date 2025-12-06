@@ -1,6 +1,8 @@
 <?php
 // ReceiveJson.php
 
+require_once __DIR__ . '/auth_check.php';
+
 // Includi la funzione di logging
 require_once 'LogDbJson.php';
 
@@ -11,10 +13,10 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 // Percorso della cartella dove salvare il file JSON caricato
-$uploadDir = __DIR__ . '/appdata';
+$uploadDir = __DIR__ . '/AppData';
 
 // Controlla se la directory "db" esiste, altrimenti la crea
-$databaseDir = __DIR__ . '/appdata/db';
+$databaseDir = __DIR__ . '/AppData/db';
 if (!is_dir($databaseDir)) {
     mkdir($databaseDir, 0755, true);
 }

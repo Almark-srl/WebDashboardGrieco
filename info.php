@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/auth_check.php';
+
 // Abilita il reporting degli errori
 error_reporting(E_ALL);
 ini_set('display_errors', 1);

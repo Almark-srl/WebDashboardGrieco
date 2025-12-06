@@ -1,3 +1,5 @@
+<?php require_once __DIR__ . '/auth_check.php'; ?>
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -131,7 +133,7 @@
         <ul id="fileList"></ul>
         <button id="unifyButton">Unifica i file</button>
         <div id="message"></div>
-        <button id="backButton" onclick="location.href='index.html'">Torna alla Dashboard</button>
+        <button id="backButton" onclick="location.href='index.php'">Torna alla Dashboard</button>
     </div>
 
     <!-- Includi le librerie necessarie tramite jsDelivr CDN -->

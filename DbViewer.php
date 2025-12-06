@@ -1,3 +1,5 @@
+<?php require_once __DIR__ . '/auth_check.php'; ?>
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -275,7 +277,7 @@ async function caricaDati() {
 
     try {
         // Aggiungi un parametro unico (timestamp) per bypassare la cache
-        const url = 'appdata/db/NewGrieco.json?' + new Date().getTime();
+        const url = 'AppData/db/NewGrieco.json?' + new Date().getTime();
         const response = await fetch(url, { cache: "no-store" });
         const data = await response.json();
         currentData = data[selectedTable] || [];

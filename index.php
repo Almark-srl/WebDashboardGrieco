@@ -83,14 +83,14 @@
     </header>
 
     <div id="buttonContainer">
-	    <button onclick="location.href='Ordini.html'">Ordini</button>
-		<button onclick="location.href='MagazziniAcqui.html'">Magazzini Acqui</button>
-        <button onclick="location.href='DbViewer.html'">DB Viewer</button>
-		<button onclick="location.href='UploadJson.html'">Upload Json</button>
-        <button onclick="location.href='ConvertiFatture.html'">Converti Fatture</button>
-        <button onclick="location.href='CsvXlsxConverter.html'">CSV ↔ XLSX Converter</button>
-        <button onclick="location.href='Unificatore.html'">Unificatore</button>
-        <button onclick="location.href='log.html'">Log Db Update</button>
+            <button onclick="location.href='Ordini.php'">Ordini</button>
+                <button onclick="location.href='MagazziniAcqui.php'">Magazzini Acqui</button>
+        <button onclick="location.href='DbViewer.php'">DB Viewer</button>
+                <button onclick="location.href='UploadJson.php'">Upload Json</button>
+        <button onclick="location.href='ConvertiFatture.php'">Converti Fatture</button>
+        <button onclick="location.href='CsvXlsxConverter.php'">CSV ↔ XLSX Converter</button>
+        <button onclick="location.href='Unificatore.php'">Unificatore</button>
+        <button onclick="location.href='log.php'">Log Db Update</button>
     </div>
 </body>
 </html>

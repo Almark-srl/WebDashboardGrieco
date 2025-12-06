@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/../auth_check.php';
+
 header("Content-Type: application/json");
 
 $configPath = __DIR__ . "/../AppData/db/ConfigurazioniFornitori.json";

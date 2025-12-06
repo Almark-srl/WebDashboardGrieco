@@ -1,3 +1,5 @@
+<?php require_once __DIR__ . '/auth_check.php'; ?>
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -26,7 +28,7 @@
         <ul id="fileList" class="file-list"></ul>
         <button id="uploadButton">Carica JSON</button>
         <div id="message"></div>
-        <button class="back-button" onclick="location.href='index.html'">Torna alla Dashboard</button>
+        <button class="back-button" onclick="location.href='index.php'">Torna alla Dashboard</button>
     </div>
 
     <script>

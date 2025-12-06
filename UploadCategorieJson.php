@@ -1,6 +1,8 @@
 <?php
 // UploadCategorieJson.php
 
+require_once __DIR__ . '/auth_check.php';
+
 date_default_timezone_set('Europe/Rome'); // Imposta il fuso orario a Roma
 
 // Abilita la visualizzazione degli errori per il debugging (disabilita in produzione)
@@ -8,7 +10,7 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 // Percorso della cartella dove salvare le note JSON
-$commentsDir = __DIR__ . '/appdata/comments';
+$commentsDir = __DIR__ . '/AppData/comments';
 
 // Verifica se la directory "comments" esiste, altrimenti la crea
 if (!is_dir($commentsDir)) {
@@ -20,7 +22,7 @@ if (!is_dir($commentsDir)) {
 
 // Funzione di logging per debugging (opzionale)
 function logMessage($message) {
-    $logFile = __DIR__ . '/appdata/db/log.txt';
+    $logFile = __DIR__ . '/AppData/db/log.txt';
     file_put_contents($logFile, "[" . date('Y-m-d H:i:s') . "] " . $message . PHP_EOL, FILE_APPEND);
 }
 

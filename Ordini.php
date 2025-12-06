@@ -1,3 +1,5 @@
+<?php require_once __DIR__ . '/auth_check.php'; ?>
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -635,7 +637,7 @@
         // Funzione per caricare e unire i dati dal nuovo database JSON
         async function fetchData() {
             try {
-                const data = await loadJSON('appdata/db/NewGrieco.json');
+                const data = await loadJSON('AppData/db/NewGrieco.json');
                 destinatariData = data.Destinatari || [];
                 canvassData = data.Canvass || [];
 
@@ -1109,7 +1111,7 @@
         async function loadComments(codiceCliente) {
             if (!codiceCliente) return;
 
-            const url = `appdata/comments/${codiceCliente}.json`;
+            const url = `AppData/comments/${codiceCliente}.json`;
 
             try {
                 const response = await fetch(url);

@@ -1,3 +1,5 @@
+<?php require_once __DIR__ . '/auth_check.php'; ?>
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -81,7 +83,7 @@
                     const logFileName = `log_${startDate.getFullYear()}-${String(startDate.getMonth() + 1).padStart(2, '0')}-${String(startDate.getDate()).padStart(2, '0')}.txt`;
                     console.log("Nome del file di log:", logFileName);
 
-                    const response = await fetch(`/appdata/db/logs/${logFileName}`);
+                    const response = await fetch(`/AppData/db/logs/${logFileName}`);
                     
                     if (!response.ok) {
                         throw new Error("File di log non trovato.");

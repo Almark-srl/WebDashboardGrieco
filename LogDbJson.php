@@ -11,7 +11,7 @@ date_default_timezone_set('Europe/Rome'); // Imposta il fuso orario a Roma
  */
 function logMessage($message, $daysToKeep = 30) {
     // Directory dei log
-    $logDir = __DIR__ . '/appdata/db/logs';
+    $logDir = __DIR__ . '/AppData/db/logs';
 
     // Crea la directory dei log se non esiste
     if (!is_dir($logDir)) {

@@ -181,7 +181,7 @@ function updateDatabase($uploadedFile, $codiceAgente) {
     logMessage("Data e ora di inizio delle operazioni di update del database locale");
 
     // Percorso al database JSON locale
-    $databaseDir = __DIR__ . '/appdata/db';
+    $databaseDir = __DIR__ . '/AppData/db';
     $databaseFile = $databaseDir . '/NewGrieco.json';
 
     // Leggi il file JSON ricevuto
