@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestione Chiusura di Cassa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestione Chiusura di Cassa</h1>
+    </header>
+    <main class="container">
+        <!-- Prima riga -->
+        <section class="colonna entrata">
+            <h2>Entrate</h2>
+            <button onclick="location.href='DepositoContante.html'">Deposito contante</button>
+            <button onclick="location.href='Incasso_Pagamento.html'">Incasso - pagamento</button>
+            <button onclick="location.href='Incasso_Pagamento_terzi.html'">Incasso - pagamento c/terzi</button>
+        </section>
+        <section class="colonna uscita">
+            <h2>Uscite</h2>
+            <button onclick="location.href='PagamentoForniotre.html'">Pagamento Fornitore</button>
+            <button onclick="location.href='PagamentoSoci.html'">Pagamento Soci</button>
+            <button onclick="location.href='RimborsoCliente.html'">Rimborso cliente</button>
+        </section>
+        <section class="colonna annotazione">
+            <h2>Annotazioni</h2>
+            <button onclick="location.href='TrasferimentoFondi.html'">Trasferimento Fondi</button>
+            <button onclick="location.href='RientroSospeso.html'">Rientro Sospeso</button>
+            <button onclick="location.href='Sospeso.html'">Sospeso</button>
+            <button onclick="location.href='ChiusuraDiCassa.html'">Chiusura di cassa</button>
+            <button onclick="location.href='AnnullamentoScontrino.html'">Annullamento Scontrino</button>
+            <button onclick="location.href='ResoCliente.html'">Reso Cliente</button>
+        </section>
+
+        <!-- Seconda riga -->
+        <section class="colonna consultazione">
+            <h2>Consultazione</h2>
+            <button onclick="location.href='Statistiche.html'">Statistiche</button>
+        </section>
+        <section class="colonna correzioni">
+            <h2>Correzioni</h2>
+            <button onclick="location.href='Storno.html'">Storna operazione</button>
+        </section>
+        <section class="colonna impostazioni">
+            <h2>Impostazioni</h2>
+            <button onclick="location.href='SaldiIniziali.html'">Saldi Iniziali</button>
+            <button onclick="location.href='Quadratura.html'">Quadratura</button>
+        </section>
+    </main>
+</body>
+</html>

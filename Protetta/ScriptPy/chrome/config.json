@@ -1,0 +1,47 @@
+{
+    "configs": {
+        "config1": {
+            "url_selenium": "https://raccolta-ordini-newgrieco.ditechonline.it/login",
+            "username_selenium": "Ag000046",
+            "password_selenium": "proshop46",
+            "url_upload": "https://app.colazzo.eu/ReceiveJson.php",
+            "username_http": "Alessandro",
+            "password_http": "Cesare.30072013!",
+            "codice_agente": "AG046",
+            "show_browser": false
+        },
+        "config2": {
+            "url_selenium": "https://raccolta-ordini-newgrieco.ditechonline.it/login",
+            "username_selenium": "Ag000022",
+            "password_selenium": "Proshop22",
+            "url_upload": "https://app.colazzo.eu/ReceiveJson.php",
+            "username_http": "Alessandro",
+            "password_http": "Cesare.30072013!",
+            "codice_agente": "AG022",
+            "show_browser": false
+        }
+    },
+    "settings": {
+        "logging": {
+            "log_file": "script.log",
+            "log_rotation_when": "midnight",
+            "log_rotation_interval": 1,
+            "log_rotation_backup_count": 7,
+            "log_level": "INFO",
+            "formatter": "%(asctime)s - %(levelname)s - %(message)s"
+        },
+        "timeouts": {
+            "login_timeout": 20,
+            "data_load_timeout": 60,
+            "upload_timeout": 60
+        },
+        "retries": {
+            "max_page_retries": 10,
+            "max_data_retries": 10
+        },
+        "monitoring": {
+            "stable_count_duration": 30,
+            "check_interval": 5
+        }
+    }
+}

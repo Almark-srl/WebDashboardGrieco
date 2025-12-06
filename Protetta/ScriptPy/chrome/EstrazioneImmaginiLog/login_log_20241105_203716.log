@@ -1,0 +1,395 @@
+2024-11-05 20:37:16,261 - INFO - ====== WebDriver manager ======
+2024-11-05 20:37:16,906 - INFO - Get LATEST chromedriver version for google-chrome
+2024-11-05 20:37:16,909 - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2024-11-05 20:37:16,989 - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/11" 200 8095
+2024-11-05 20:37:16,995 - INFO - Get LATEST chromedriver version for google-chrome
+2024-11-05 20:37:16,997 - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2024-11-05 20:37:17,056 - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/11" 200 8095
+2024-11-05 20:37:17,059 - INFO - There is no [win64] chromedriver "130.0.6723.93" for browser google-chrome "130.0.6723" in cache
+2024-11-05 20:37:17,059 - INFO - Get LATEST chromedriver version for google-chrome
+2024-11-05 20:37:17,061 - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2024-11-05 20:37:17,119 - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/11" 200 8095
+2024-11-05 20:37:17,123 - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2024-11-05 20:37:17,188 - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/known-good-versions-with-downloads.json HTTP/11" 200 64561
+2024-11-05 20:37:17,214 - INFO - WebDriver version 130.0.6723.93 selected
+2024-11-05 20:37:17,215 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/130.0.6723.93/win32/chromedriver-win32.zip
+2024-11-05 20:37:17,215 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/130.0.6723.93/win32/chromedriver-win32.zip
+2024-11-05 20:37:17,216 - DEBUG - Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-11-05 20:37:17,301 - DEBUG - https://storage.googleapis.com:443 "GET /chrome-for-testing-public/130.0.6723.93/win32/chromedriver-win32.zip HTTP/11" 200 8452130
+2024-11-05 20:37:17,302 - INFO - Driver downloading response is 200
+2024-11-05 20:37:17,483 - INFO - Get LATEST chromedriver version for google-chrome
+2024-11-05 20:37:17,484 - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2024-11-05 20:37:17,544 - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/11" 200 8095
+2024-11-05 20:37:17,633 - INFO - Driver has been saved in cache [C:\Users\aless\.wdm\drivers\chromedriver\win64\130.0.6723.93]
+2024-11-05 20:37:17,634 - DEBUG - Skipping Selenium Manager; path to chrome driver specified in Service class: C:\Users\aless\.wdm\drivers\chromedriver\win64\130.0.6723.93\chromedriver-win32/chromedriver.exe
+2024-11-05 20:37:17,767 - DEBUG - Started executable: `C:\Users\aless\.wdm\drivers\chromedriver\win64\130.0.6723.93\chromedriver-win32/chromedriver.exe` in a child process with pid: 1928 using 0 to output -3
+2024-11-05 20:37:18,276 - DEBUG - POST http://localhost:53075/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'goog:chromeOptions': {'prefs': {'download.default_directory': 'C:\\Users\\aless\\Desktop\\AppColazzo\\ScriptPy\\chrome\\20241105203717_Download', 'download.prompt_for_download': False, 'download.directory_upgrade': True, 'safebrowsing.enabled': True}, 'extensions': [], 'args': ['--log-level=3', '--silent', '--disable-logging', '--enable-logging=false', '--v=0', '--headless', '--disable-gpu', '--no-sandbox', '--disable-dev-shm-usage', '--window-size=1920,1080', '--disable-extensions', '--disable-infobars']}}}}
+2024-11-05 20:37:18,277 - DEBUG - Starting new HTTP connection (1): localhost:53075
+2024-11-05 20:37:18,895 - DEBUG - http://localhost:53075 "POST /session HTTP/11" 200 0
+2024-11-05 20:37:18,895 - DEBUG - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"130.0.6723.92","chrome":{"chromedriverVersion":"130.0.6723.93 (dbcf0550c05ee0bd99b0349268818840f4b48136-refs/branch-heads/6723@{#1519})","userDataDir":"C:\\Users\\aless\\AppData\\Local\\Temp\\scoped_dir1928_1336587924"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:53079"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"fbfa83518fb250a79cf41479802ba798"}} | headers=HTTPHeaderDict({'Content-Length': '881', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:18,895 - DEBUG - Finished Request
+2024-11-05 20:37:18,895 - INFO - Browser avviato in modalità headless con successo.
+2024-11-05 20:37:18,895 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/url {'url': 'http://govendite.gottardospa.it/'}
+2024-11-05 20:37:20,280 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/url HTTP/11" 200 0
+2024-11-05 20:37:20,280 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,280 - DEBUG - Finished Request
+2024-11-05 20:37:20,280 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//span[text()='Accedi']"}
+2024-11-05 20:37:20,286 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:20,286 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.21"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,286 - DEBUG - Finished Request
+2024-11-05 20:37:20,287 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.21'}]}
+2024-11-05 20:37:20,293 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:20,293 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,293 - DEBUG - Finished Request
+2024-11-05 20:37:20,293 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_liferay_login_web_portlet_LoginPortlet_login"]'}
+2024-11-05 20:37:20,298 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:20,298 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.2"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,298 - DEBUG - Finished Request
+2024-11-05 20:37:20,298 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_liferay_login_web_portlet_LoginPortlet_password"]'}
+2024-11-05 20:37:20,303 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:20,304 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.4"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,304 - DEBUG - Finished Request
+2024-11-05 20:37:20,304 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.2/value {'text': 'ingr29696', 'value': ['i', 'n', 'g', 'r', '2', '9', '6', '9', '6']}
+2024-11-05 20:37:20,338 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.2/value HTTP/11" 200 0
+2024-11-05 20:37:20,338 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,338 - DEBUG - Finished Request
+2024-11-05 20:37:20,339 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.4/value {'text': 'g0tt1234!', 'value': ['g', '0', 't', 't', '1', '2', '3', '4', '!']}
+2024-11-05 20:37:20,363 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.4/value HTTP/11" 200 0
+2024-11-05 20:37:20,363 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,363 - DEBUG - Finished Request
+2024-11-05 20:37:20,363 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.21/click {}
+2024-11-05 20:37:20,400 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.CCB63F5B2FA88402746DAAE375EFD7EE.e.21/click HTTP/11" 200 0
+2024-11-05 20:37:20,400 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,400 - DEBUG - Finished Request
+2024-11-05 20:37:20,401 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'link text', 'value': 'Ricerca Immagini Prodotto'}
+2024-11-05 20:37:20,408 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 404 0
+2024-11-05 20:37:20,409 - DEBUG - Remote response: status=404 | data={"value":{"error":"no such element","message":"no such element: Unable to locate element: {\"method\":\"link text\",\"selector\":\"Ricerca Immagini Prodotto\"}\n  (Session info: chrome=130.0.6723.92)","stacktrace":"\tGetHandleVerifier [0x00B43913+24035]\n\t(No symbol) [0x00ACBCA4]\n\t(No symbol) [0x009AC2D3]\n\t(No symbol) [0x009EDC86]\n\t(No symbol) [0x009EDECB]\n\t(No symbol) [0x00A2B9D2]\n\t(No symbol) [0x00A0FED4]\n\t(No symbol) [0x00A2953F]\n\t(No symbol) [0x00A0FC26]\n\t(No symbol) [0x009E218C]\n\t(No symbol) [0x009E310D]\n\tGetHandleVerifier [0x00DE9743+2800659]\n\tGetHandleVerifier [0x00E442FE+3172302]\n\tGetHandleVerifier [0x00E3CF12+3142626]\n\tGetHandleVerifier [0x00BE6CC0+692624]\n\t(No symbol) [0x00AD4CBD]\n\t(No symbol) [0x00AD19C8]\n\t(No symbol) [0x00AD1B60]\n\t(No symbol) [0x00AC4010]\n\tBaseThreadInitThunk [0x75CC7BA9+25]\n\tRtlInitializeExceptionChain [0x7784C0CB+107]\n\tRtlClearBits [0x7784C04F+191]\n"}} | headers=HTTPHeaderDict({'Content-Length': '937', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:20,409 - DEBUG - Finished Request
+2024-11-05 20:37:20,909 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'link text', 'value': 'Ricerca Immagini Prodotto'}
+2024-11-05 20:37:23,222 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:23,223 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.8703E6D102207E4CA63A3C5F2DDF22B6.e.33"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:23,223 - DEBUG - Finished Request
+2024-11-05 20:37:23,223 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.8703E6D102207E4CA63A3C5F2DDF22B6.e.33'}]}
+2024-11-05 20:37:23,227 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:23,228 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:23,228 - DEBUG - Finished Request
+2024-11-05 20:37:23,228 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/url {'url': 'https://govendite.gottardospa.it/ricerca-immagini-prodotto'}
+2024-11-05 20:37:24,143 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/url HTTP/11" 200 0
+2024-11-05 20:37:24,143 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,143 - DEBUG - Finished Request
+2024-11-05 20:37:24,157 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:24,162 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:24,163 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.36"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,163 - DEBUG - Finished Request
+2024-11-05 20:37:24,163 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.36'}]}
+2024-11-05 20:37:24,166 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:24,166 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,166 - DEBUG - Finished Request
+2024-11-05 20:37:24,166 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.36/clear {}
+2024-11-05 20:37:24,180 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.36/clear HTTP/11" 200 0
+2024-11-05 20:37:24,180 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,180 - DEBUG - Finished Request
+2024-11-05 20:37:24,180 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.36/value {'text': '8050713232177', 'value': ['8', '0', '5', '0', '7', '1', '3', '2', '3', '2', '1', '7', '7']}
+2024-11-05 20:37:24,203 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.36/value HTTP/11" 200 0
+2024-11-05 20:37:24,203 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,204 - DEBUG - Finished Request
+2024-11-05 20:37:24,204 - DEBUG - Inserito il codice '8050713232177' nella casella di ricerca.
+2024-11-05 20:37:24,204 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '.btn-default'}
+2024-11-05 20:37:24,209 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:24,209 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.42"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,209 - DEBUG - Finished Request
+2024-11-05 20:37:24,210 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.42/click {}
+2024-11-05 20:37:24,228 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.F9A811B48DC50F35939CDCA68AF71A47.e.42/click HTTP/11" 200 0
+2024-11-05 20:37:24,228 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,228 - DEBUG - Finished Request
+2024-11-05 20:37:24,228 - DEBUG - Cliccato sul pulsante 'Ricerca'.
+2024-11-05 20:37:24,228 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:24,233 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 404 0
+2024-11-05 20:37:24,234 - DEBUG - Remote response: status=404 | data={"value":{"error":"no such element","message":"no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@class='card']\"}\n  (Session info: chrome=130.0.6723.92)","stacktrace":"\tGetHandleVerifier [0x00B43913+24035]\n\t(No symbol) [0x00ACBCA4]\n\t(No symbol) [0x009AC2D3]\n\t(No symbol) [0x009EDC86]\n\t(No symbol) [0x009EDECB]\n\t(No symbol) [0x00A2B9D2]\n\t(No symbol) [0x00A0FED4]\n\t(No symbol) [0x00A2953F]\n\t(No symbol) [0x00A0FC26]\n\t(No symbol) [0x009E218C]\n\t(No symbol) [0x009E310D]\n\tGetHandleVerifier [0x00DE9743+2800659]\n\tGetHandleVerifier [0x00E442FE+3172302]\n\tGetHandleVerifier [0x00E3CF12+3142626]\n\tGetHandleVerifier [0x00BE6CC0+692624]\n\t(No symbol) [0x00AD4CBD]\n\t(No symbol) [0x00AD19C8]\n\t(No symbol) [0x00AD1B60]\n\t(No symbol) [0x00AC4010]\n\tBaseThreadInitThunk [0x75CC7BA9+25]\n\tRtlInitializeExceptionChain [0x7784C0CB+107]\n\tRtlClearBits [0x7784C04F+191]\n"}} | headers=HTTPHeaderDict({'Content-Length': '928', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:24,234 - DEBUG - Finished Request
+2024-11-05 20:37:24,734 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:33,719 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:33,719 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,719 - DEBUG - Finished Request
+2024-11-05 20:37:33,719 - DEBUG - Result card trovata.
+2024-11-05 20:37:33,719 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono stati trovati articoli')]"}
+2024-11-05 20:37:33,726 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements HTTP/11" 200 0
+2024-11-05 20:37:33,726 - DEBUG - Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,726 - DEBUG - Finished Request
+2024-11-05 20:37:33,726 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono state trovate immagini')]"}
+2024-11-05 20:37:33,732 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements HTTP/11" 200 0
+2024-11-05 20:37:33,732 - DEBUG - Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.50"}]} | headers=HTTPHeaderDict({'Content-Length': '128', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,732 - DEBUG - Finished Request
+2024-11-05 20:37:33,732 - DEBUG - Errore salvato per il codice 8050713232177 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:33,733 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:33,737 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:33,737 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,737 - DEBUG - Finished Request
+2024-11-05 20:37:33,738 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45'}]}
+2024-11-05 20:37:33,741 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:33,741 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,741 - DEBUG - Finished Request
+2024-11-05 20:37:33,741 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45/clear {}
+2024-11-05 20:37:33,758 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45/clear HTTP/11" 200 0
+2024-11-05 20:37:33,758 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,759 - DEBUG - Finished Request
+2024-11-05 20:37:33,759 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45/value {'text': '8050713239848', 'value': ['8', '0', '5', '0', '7', '1', '3', '2', '3', '9', '8', '4', '8']}
+2024-11-05 20:37:33,783 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45/value HTTP/11" 200 0
+2024-11-05 20:37:33,783 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,784 - DEBUG - Finished Request
+2024-11-05 20:37:33,784 - DEBUG - Inserito il codice '8050713239848' nella casella di ricerca.
+2024-11-05 20:37:33,784 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '.btn-default'}
+2024-11-05 20:37:33,788 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:33,788 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.53"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,788 - DEBUG - Finished Request
+2024-11-05 20:37:33,788 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.53/click {}
+2024-11-05 20:37:33,807 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.53/click HTTP/11" 200 0
+2024-11-05 20:37:33,807 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,807 - DEBUG - Finished Request
+2024-11-05 20:37:33,807 - DEBUG - Cliccato sul pulsante 'Ricerca'.
+2024-11-05 20:37:33,807 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:33,825 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:33,825 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,825 - DEBUG - Finished Request
+2024-11-05 20:37:33,825 - DEBUG - Result card trovata.
+2024-11-05 20:37:33,826 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono stati trovati articoli')]"}
+2024-11-05 20:37:33,830 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements HTTP/11" 200 0
+2024-11-05 20:37:33,830 - DEBUG - Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,831 - DEBUG - Finished Request
+2024-11-05 20:37:33,831 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono state trovate immagini')]"}
+2024-11-05 20:37:33,837 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.49/elements HTTP/11" 200 0
+2024-11-05 20:37:33,838 - DEBUG - Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.50"}]} | headers=HTTPHeaderDict({'Content-Length': '128', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,838 - DEBUG - Finished Request
+2024-11-05 20:37:33,838 - DEBUG - Errore salvato per il codice 8050713239848 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:33,839 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:33,843 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:33,843 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,843 - DEBUG - Finished Request
+2024-11-05 20:37:33,843 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45'}]}
+2024-11-05 20:37:33,848 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:33,848 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:33,848 - DEBUG - Finished Request
+2024-11-05 20:37:33,848 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45/clear {}
+2024-11-05 20:37:35,854 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.D4095BF2A5450EB3A493AE83AD5FB48D.e.45/clear HTTP/11" 404 0
+2024-11-05 20:37:35,855 - DEBUG - Remote response: status=404 | data={"value":{"error":"stale element reference","message":"stale element reference: stale element not found\n  (Session info: chrome=130.0.6723.92)","stacktrace":"\tGetHandleVerifier [0x00B43913+24035]\n\t(No symbol) [0x00ACBCA4]\n\t(No symbol) [0x009AC2D3]\n\t(No symbol) [0x009BA596]\n\t(No symbol) [0x009B262F]\n\t(No symbol) [0x009B09C2]\n\t(No symbol) [0x009B35E8]\n\t(No symbol) [0x009B3660]\n\t(No symbol) [0x009EF6B2]\n\t(No symbol) [0x009E5712]\n\t(No symbol) [0x00A0FE8C]\n\t(No symbol) [0x009E3C04]\n\t(No symbol) [0x00A10124]\n\t(No symbol) [0x00A2953F]\n\t(No symbol) [0x00A0FC26]\n\t(No symbol) [0x009E218C]\n\t(No symbol) [0x009E310D]\n\tGetHandleVerifier [0x00DE9743+2800659]\n\tGetHandleVerifier [0x00E442FE+3172302]\n\tGetHandleVerifier [0x00E3CF12+3142626]\n\tGetHandleVerifier [0x00BE6CC0+692624]\n\t(No symbol) [0x00AD4CBD]\n\t(No symbol) [0x00AD19C8]\n\t(No symbol) [0x00AD1B60]\n\t(No symbol) [0x00AC4010]\n\tBaseThreadInitThunk [0x75CC7BA9+25]\n\tRtlInitializeExceptionChain [0x7784C0CB+107]\n\tRtlClearBits [0x7784C04F+191]\n"}} | headers=HTTPHeaderDict({'Content-Length': '1049', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,855 - DEBUG - Finished Request
+2024-11-05 20:37:35,855 - ERROR - Errore durante l'elaborazione del codice 8050713239831: Message: stale element reference: stale element not found
+  (Session info: chrome=130.0.6723.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x00B43913+24035]
+	(No symbol) [0x00ACBCA4]
+	(No symbol) [0x009AC2D3]
+	(No symbol) [0x009BA596]
+	(No symbol) [0x009B262F]
+	(No symbol) [0x009B09C2]
+	(No symbol) [0x009B35E8]
+	(No symbol) [0x009B3660]
+	(No symbol) [0x009EF6B2]
+	(No symbol) [0x009E5712]
+	(No symbol) [0x00A0FE8C]
+	(No symbol) [0x009E3C04]
+	(No symbol) [0x00A10124]
+	(No symbol) [0x00A2953F]
+	(No symbol) [0x00A0FC26]
+	(No symbol) [0x009E218C]
+	(No symbol) [0x009E310D]
+	GetHandleVerifier [0x00DE9743+2800659]
+	GetHandleVerifier [0x00E442FE+3172302]
+	GetHandleVerifier [0x00E3CF12+3142626]
+	GetHandleVerifier [0x00BE6CC0+692624]
+	(No symbol) [0x00AD4CBD]
+	(No symbol) [0x00AD19C8]
+	(No symbol) [0x00AD1B60]
+	(No symbol) [0x00AC4010]
+	BaseThreadInitThunk [0x75CC7BA9+25]
+	RtlInitializeExceptionChain [0x7784C0CB+107]
+	RtlClearBits [0x7784C04F+191]
+
+2024-11-05 20:37:35,855 - DEBUG - Errore salvato per il codice 8050713239831 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:35,856 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:35,860 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:35,860 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,860 - DEBUG - Finished Request
+2024-11-05 20:37:35,860 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56'}]}
+2024-11-05 20:37:35,863 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:35,863 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,863 - DEBUG - Finished Request
+2024-11-05 20:37:35,863 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/clear {}
+2024-11-05 20:37:35,879 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/clear HTTP/11" 200 0
+2024-11-05 20:37:35,879 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,879 - DEBUG - Finished Request
+2024-11-05 20:37:35,879 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/value {'text': '8002185044970', 'value': ['8', '0', '0', '2', '1', '8', '5', '0', '4', '4', '9', '7', '0']}
+2024-11-05 20:37:35,902 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/value HTTP/11" 200 0
+2024-11-05 20:37:35,902 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,902 - DEBUG - Finished Request
+2024-11-05 20:37:35,902 - DEBUG - Inserito il codice '8002185044970' nella casella di ricerca.
+2024-11-05 20:37:35,902 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '.btn-default'}
+2024-11-05 20:37:35,906 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:35,906 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.64"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,906 - DEBUG - Finished Request
+2024-11-05 20:37:35,907 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.64/click {}
+2024-11-05 20:37:35,922 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.64/click HTTP/11" 200 0
+2024-11-05 20:37:35,922 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,922 - DEBUG - Finished Request
+2024-11-05 20:37:35,922 - DEBUG - Cliccato sul pulsante 'Ricerca'.
+2024-11-05 20:37:35,922 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:35,927 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:35,927 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.65"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,927 - DEBUG - Finished Request
+2024-11-05 20:37:35,927 - DEBUG - Result card trovata.
+2024-11-05 20:37:35,927 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.65/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono stati trovati articoli')]"}
+2024-11-05 20:37:35,932 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.65/elements HTTP/11" 200 0
+2024-11-05 20:37:35,932 - DEBUG - Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,933 - DEBUG - Finished Request
+2024-11-05 20:37:35,933 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.65/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono state trovate immagini')]"}
+2024-11-05 20:37:35,937 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.65/elements HTTP/11" 200 0
+2024-11-05 20:37:35,937 - DEBUG - Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.66"}]} | headers=HTTPHeaderDict({'Content-Length': '128', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,938 - DEBUG - Finished Request
+2024-11-05 20:37:35,938 - DEBUG - Errore salvato per il codice 8002185044970 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:35,938 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:35,942 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:35,942 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,942 - DEBUG - Finished Request
+2024-11-05 20:37:35,943 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56'}]}
+2024-11-05 20:37:35,946 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:35,946 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,946 - DEBUG - Finished Request
+2024-11-05 20:37:35,946 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/clear {}
+2024-11-05 20:37:35,961 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/clear HTTP/11" 200 0
+2024-11-05 20:37:35,961 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:35,961 - DEBUG - Finished Request
+2024-11-05 20:37:35,961 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/value {'text': '8033564685774', 'value': ['8', '0', '3', '3', '5', '6', '4', '6', '8', '5', '7', '7', '4']}
+2024-11-05 20:37:37,081 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.806FBBF0D12A8547F68EB3C88284CB54.e.56/value HTTP/11" 404 0
+2024-11-05 20:37:37,081 - DEBUG - Remote response: status=404 | data={"value":{"error":"stale element reference","message":"stale element reference: stale element not found\n  (Session info: chrome=130.0.6723.92)","stacktrace":"\tGetHandleVerifier [0x00B43913+24035]\n\t(No symbol) [0x00ACBCA4]\n\t(No symbol) [0x009AC2D3]\n\t(No symbol) [0x009BA596]\n\t(No symbol) [0x009B262F]\n\t(No symbol) [0x009B09C2]\n\t(No symbol) [0x009B35E8]\n\t(No symbol) [0x009B3660]\n\t(No symbol) [0x009EE752]\n\t(No symbol) [0x009EE7D1]\n\t(No symbol) [0x009E6893]\n\t(No symbol) [0x00A0FE8C]\n\t(No symbol) [0x009E3C04]\n\t(No symbol) [0x00A10124]\n\t(No symbol) [0x00A2953F]\n\t(No symbol) [0x00A0FC26]\n\t(No symbol) [0x009E218C]\n\t(No symbol) [0x009E310D]\n\tGetHandleVerifier [0x00DE9743+2800659]\n\tGetHandleVerifier [0x00E442FE+3172302]\n\tGetHandleVerifier [0x00E3CF12+3142626]\n\tGetHandleVerifier [0x00BE6CC0+692624]\n\t(No symbol) [0x00AD4CBD]\n\t(No symbol) [0x00AD19C8]\n\t(No symbol) [0x00AD1B60]\n\t(No symbol) [0x00AC4010]\n\tBaseThreadInitThunk [0x75CC7BA9+25]\n\tRtlInitializeExceptionChain [0x7784C0CB+107]\n\tRtlClearBits [0x7784C04F+191]\n"}} | headers=HTTPHeaderDict({'Content-Length': '1077', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,082 - DEBUG - Finished Request
+2024-11-05 20:37:37,082 - ERROR - Errore durante l'elaborazione del codice 8033564685774: Message: stale element reference: stale element not found
+  (Session info: chrome=130.0.6723.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x00B43913+24035]
+	(No symbol) [0x00ACBCA4]
+	(No symbol) [0x009AC2D3]
+	(No symbol) [0x009BA596]
+	(No symbol) [0x009B262F]
+	(No symbol) [0x009B09C2]
+	(No symbol) [0x009B35E8]
+	(No symbol) [0x009B3660]
+	(No symbol) [0x009EE752]
+	(No symbol) [0x009EE7D1]
+	(No symbol) [0x009E6893]
+	(No symbol) [0x00A0FE8C]
+	(No symbol) [0x009E3C04]
+	(No symbol) [0x00A10124]
+	(No symbol) [0x00A2953F]
+	(No symbol) [0x00A0FC26]
+	(No symbol) [0x009E218C]
+	(No symbol) [0x009E310D]
+	GetHandleVerifier [0x00DE9743+2800659]
+	GetHandleVerifier [0x00E442FE+3172302]
+	GetHandleVerifier [0x00E3CF12+3142626]
+	GetHandleVerifier [0x00BE6CC0+692624]
+	(No symbol) [0x00AD4CBD]
+	(No symbol) [0x00AD19C8]
+	(No symbol) [0x00AD1B60]
+	(No symbol) [0x00AC4010]
+	BaseThreadInitThunk [0x75CC7BA9+25]
+	RtlInitializeExceptionChain [0x7784C0CB+107]
+	RtlClearBits [0x7784C04F+191]
+
+2024-11-05 20:37:37,082 - DEBUG - Errore salvato per il codice 8033564685774 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:37,083 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:37,087 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:37,087 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.68"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,087 - DEBUG - Finished Request
+2024-11-05 20:37:37,087 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.68'}]}
+2024-11-05 20:37:37,091 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:37,091 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,091 - DEBUG - Finished Request
+2024-11-05 20:37:37,092 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.68/clear {}
+2024-11-05 20:37:37,118 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.68/clear HTTP/11" 200 0
+2024-11-05 20:37:37,119 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,119 - DEBUG - Finished Request
+2024-11-05 20:37:37,119 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.68/value {'text': '8033564683299', 'value': ['8', '0', '3', '3', '5', '6', '4', '6', '8', '3', '2', '9', '9']}
+2024-11-05 20:37:37,143 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.68/value HTTP/11" 200 0
+2024-11-05 20:37:37,143 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,143 - DEBUG - Finished Request
+2024-11-05 20:37:37,143 - DEBUG - Inserito il codice '8033564683299' nella casella di ricerca.
+2024-11-05 20:37:37,143 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '.btn-default'}
+2024-11-05 20:37:37,147 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:37,147 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.75"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,147 - DEBUG - Finished Request
+2024-11-05 20:37:37,147 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.75/click {}
+2024-11-05 20:37:37,165 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.50121820927EAFD18563AF3BE96413DE.e.75/click HTTP/11" 200 0
+2024-11-05 20:37:37,165 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,165 - DEBUG - Finished Request
+2024-11-05 20:37:37,166 - DEBUG - Cliccato sul pulsante 'Ricerca'.
+2024-11-05 20:37:37,166 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:37,170 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 404 0
+2024-11-05 20:37:37,170 - DEBUG - Remote response: status=404 | data={"value":{"error":"no such element","message":"no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@class='card']\"}\n  (Session info: chrome=130.0.6723.92)","stacktrace":"\tGetHandleVerifier [0x00B43913+24035]\n\t(No symbol) [0x00ACBCA4]\n\t(No symbol) [0x009AC2D3]\n\t(No symbol) [0x009EDC86]\n\t(No symbol) [0x009EDECB]\n\t(No symbol) [0x00A2B9D2]\n\t(No symbol) [0x00A0FED4]\n\t(No symbol) [0x00A2953F]\n\t(No symbol) [0x00A0FC26]\n\t(No symbol) [0x009E218C]\n\t(No symbol) [0x009E310D]\n\tGetHandleVerifier [0x00DE9743+2800659]\n\tGetHandleVerifier [0x00E442FE+3172302]\n\tGetHandleVerifier [0x00E3CF12+3142626]\n\tGetHandleVerifier [0x00BE6CC0+692624]\n\t(No symbol) [0x00AD4CBD]\n\t(No symbol) [0x00AD19C8]\n\t(No symbol) [0x00AD1B60]\n\t(No symbol) [0x00AC4010]\n\tBaseThreadInitThunk [0x75CC7BA9+25]\n\tRtlInitializeExceptionChain [0x7784C0CB+107]\n\tRtlClearBits [0x7784C04F+191]\n"}} | headers=HTTPHeaderDict({'Content-Length': '928', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:37,170 - DEBUG - Finished Request
+2024-11-05 20:37:37,672 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:39,392 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:39,392 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,392 - DEBUG - Finished Request
+2024-11-05 20:37:39,392 - DEBUG - Result card trovata.
+2024-11-05 20:37:39,392 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono stati trovati articoli')]"}
+2024-11-05 20:37:39,395 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements HTTP/11" 200 0
+2024-11-05 20:37:39,395 - DEBUG - Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,395 - DEBUG - Finished Request
+2024-11-05 20:37:39,396 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono state trovate immagini')]"}
+2024-11-05 20:37:39,399 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements HTTP/11" 200 0
+2024-11-05 20:37:39,399 - DEBUG - Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.84"}]} | headers=HTTPHeaderDict({'Content-Length': '128', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,399 - DEBUG - Finished Request
+2024-11-05 20:37:39,399 - DEBUG - Errore salvato per il codice 8033564683299 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:39,400 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:39,404 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:39,404 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,404 - DEBUG - Finished Request
+2024-11-05 20:37:39,404 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78'}]}
+2024-11-05 20:37:39,407 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:39,408 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,408 - DEBUG - Finished Request
+2024-11-05 20:37:39,408 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/clear {}
+2024-11-05 20:37:39,422 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/clear HTTP/11" 200 0
+2024-11-05 20:37:39,422 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,422 - DEBUG - Finished Request
+2024-11-05 20:37:39,423 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/value {'text': '8033564683268', 'value': ['8', '0', '3', '3', '5', '6', '4', '6', '8', '3', '2', '6', '8']}
+2024-11-05 20:37:39,446 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/value HTTP/11" 200 0
+2024-11-05 20:37:39,446 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,447 - DEBUG - Finished Request
+2024-11-05 20:37:39,447 - DEBUG - Inserito il codice '8033564683268' nella casella di ricerca.
+2024-11-05 20:37:39,447 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '.btn-default'}
+2024-11-05 20:37:39,450 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:39,450 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.87"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,450 - DEBUG - Finished Request
+2024-11-05 20:37:39,450 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.87/click {}
+2024-11-05 20:37:39,467 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.87/click HTTP/11" 200 0
+2024-11-05 20:37:39,467 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,467 - DEBUG - Finished Request
+2024-11-05 20:37:39,467 - DEBUG - Cliccato sul pulsante 'Ricerca'.
+2024-11-05 20:37:39,468 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'xpath', 'value': "//div[@class='card']"}
+2024-11-05 20:37:39,472 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:39,473 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,473 - DEBUG - Finished Request
+2024-11-05 20:37:39,473 - DEBUG - Result card trovata.
+2024-11-05 20:37:39,473 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono stati trovati articoli')]"}
+2024-11-05 20:37:39,480 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements HTTP/11" 200 0
+2024-11-05 20:37:39,480 - DEBUG - Remote response: status=200 | data={"value":[]} | headers=HTTPHeaderDict({'Content-Length': '12', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,480 - DEBUG - Finished Request
+2024-11-05 20:37:39,481 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements {'using': 'xpath', 'value': ".//span[contains(text(),'Non sono state trovate immagini')]"}
+2024-11-05 20:37:39,484 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.83/elements HTTP/11" 200 0
+2024-11-05 20:37:39,484 - DEBUG - Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.84"}]} | headers=HTTPHeaderDict({'Content-Length': '128', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,484 - DEBUG - Finished Request
+2024-11-05 20:37:39,484 - DEBUG - Errore salvato per il codice 8033564683268 in C:\Users\aless\Desktop\AppColazzo\ScriptPy\chrome\20241105203717_Download\EanError.txt
+2024-11-05 20:37:39,485 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element {'using': 'css selector', 'value': '[id="_com_gtt_articles_web_search_ProductImagesServicesWebSearchPortlet_keywords"]'}
+2024-11-05 20:37:39,492 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element HTTP/11" 200 0
+2024-11-05 20:37:39,492 - DEBUG - Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,492 - DEBUG - Finished Request
+2024-11-05 20:37:39,492 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78'}]}
+2024-11-05 20:37:39,494 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/execute/sync HTTP/11" 200 0
+2024-11-05 20:37:39,494 - DEBUG - Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,494 - DEBUG - Finished Request
+2024-11-05 20:37:39,494 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/clear {}
+2024-11-05 20:37:39,508 - DEBUG - http://localhost:53075 "POST /session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/clear HTTP/11" 200 0
+2024-11-05 20:37:39,509 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2024-11-05 20:37:39,509 - DEBUG - Finished Request
+2024-11-05 20:37:39,509 - DEBUG - POST http://localhost:53075/session/fbfa83518fb250a79cf41479802ba798/element/f.C7E05B39A6585F26BD583908C3AC37DD.d.E6CDDA1D7965854A6F3B4ED79ABFB087.e.78/value {'text': '8033564683282', 'value': ['8', '0', '3', '3', '5', '6', '4', '6', '8', '3', '2', '8', '2']}

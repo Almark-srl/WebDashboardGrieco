@@ -1,0 +1,17 @@
+{
+    "name": "aless/gestione-listini",
+    "autoload": {
+        "psr-4": {
+            "Aless\\GestioneListini\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alessandro Colazzo",
+            "email": "colazzo.alessandro@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^3.4"
+    }
+}

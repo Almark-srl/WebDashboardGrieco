@@ -1,0 +1,279 @@
+NewGriecoDB
+
+Equivalenza campi tra Json in arrivo sul server e Database locale con indicazione della tipologia di variabile
+
+Tabella Canvass
+	cod_articolo			-> Cod (string)
+	codice_ean			-> Ean (string)
+	descrizione_articolo		-> Descrizione (string)
+	prezzo_cessione			-> Prezzo (double)
+	sconto				-> Sconto (double)
+	um_in_imb_di_cessione		-> Um  (string)
+	qta_in_imb_di_cessione		-> Pz.um  (double)
+	aliquota_iva			-> Iva (double)
+	giacenza			-> Giacenza (double)
+					-> DataAggDb (data di aggiornamento del DB aaaa/mm/gg hh:mm:ss) indica la data in cui è stato aggiornato il record
+					-> Attivo (booleano) indica se il record è attualmente presente nei dati ricevuti che servono per aggiornare il db locale
+
+Tabella Clienti
+	CodiceAgente			-> CodiceAgente (string)
+	PMCPEC				-> CodCliente (string)
+	PMXPEC				-> RagioneSociale (string)
+	PMXPIA, PMXDIA, PMNCIA		-> Indirizzo (concateniamo per formare indirizzo completo) (string)
+	PMCAIA				-> CAP (string)
+	PMXLIA				-> Città (string)
+	PMUPIA				-> Provincia (string)
+	PMNPIA, PMNTIA			-> Telefono (concateniamo PMNPIA e PMNTIA) (string)
+	PMNFIA				-> Telefono 2 (string)
+	PMDAGR				-> Data Agg. (data aaaammgg)
+					-> DataAggDb (data di aggiornamento del DB aaaa/mm/gg hh:mm:ss) indica la data in cui è stato aggiornato il record
+					-> Attivo (booleano) indica se il record è attualmente presente nei dati ricevuti che servono per aggiornare il db locale
+
+Tabella Destinazioni
+	CodiceAgente			-> CodiceAgente  (string)
+	PMCPEC				-> CodCliente (string)
+	NDCDST				-> CodiceSede (string)
+	NDXDST				-> RagioneSocialeSede (string)
+	NDXPIC, NDXDIC, NDNCIC		-> Indirizzo (concateniamo per formare indirizzo completo) (string)
+	NDCAIC				-> CAP (string)
+	NDXLIC				-> Città (string)
+	NDUPIC				-> Provincia (string)
+	NDNPIC, NDNTIC			-> Telefono (concateniamo NDNPIC e NDNTIC) (string)
+	NDNFIC				-> Telefono 2 (string)
+	NDDIRA				-> Data Agg.1 (data aaaammgg)
+	NDCSTD				-> ProvvVett (elimina VET e gestisce intero e decimali) (double)
+	NDDAGR				-> Data Agg.2 (data aaaammgg)
+					-> DataAggDb (data di aggiornamento del DB aaaa/mm/gg hh:mm:ss) indica la data in cui è stato aggiornato il record
+					-> Attivo (booleano) indica se il record è attualmente presente nei dati ricevuti che servono per aggiornare il db locale
+
+Tabella Ordini
+	CodiceAgente			-> CodiceAgente (string)
+	UDCDST				-> CodCliente (string)
+	NDXDST				-> RagioneSociale (string)
+	UDVOLC				-> Cod.Listino (string)
+	UDVOLD				-> Listino (string)
+	UDDORD				-> Data Ordine (data aaaammgg)
+	UDNTOC				-> Numero Ordine (double)
+	UDDDAT				-> Data Fattura (data aaaammgg)
+	UDNRRC				-> N. Fattura (double)
+	UDVLOR				-> € ivato ordine (double)
+	UDVDOL				-> € ivato fattura (double)
+	UDQIMB				-> Colli ordinati (double)
+	UDNCFS				-> Colli Consegnati (double)
+	UDCSL				-> Stato ordine (string)
+					-> DataAggDb (data di aggiornamento del DB aaaa/mm/gg hh:mm:ss) indica la data in cui è stato aggiornato il record
+					-> Attivo (booleano) indica se il record è attualmente presente nei dati ricevuti che servono per aggiornare il db locale
+
+Tabella Volantini_r -> Rinomina in Volantini_prezzi
+	cod_volantino			-> CodiceVolantino (string)
+	codice_articolo			-> Cod (come in canvass) (string)
+	codice_ean			-> Ean (string)
+	descrizione_articolo		-> Descrizione (string)
+	prezzo_cessione			-> PrezzoVolantino (double)
+	um_in_imb_di_cessione		-> Um (string)
+	qta_in_imb_di_cessione		-> Pz.um (double)
+	aliquota_iva			-> Iva (double)
+	giacenza			-> Giacenza (double)
+	sconto				-> Sconto (double)
+					-> DataAggDb (data di aggiornamento del DB aaaa/mm/gg hh:mm:ss) indica la data in cui è stato aggiornato il record
+					-> Attivo (booleano) indica se il record è attualmente presente nei dati ricevuti che servono per aggiornare il db locale
+
+Tabella Volantini_t -> Rinomina in Volantini
+	cod_volantino			-> CodiceVolantino (string)
+	descrizione_volantino		-> DescrizioneVolantino (string)
+	data_inizio_volantino		-> DataInizioVolantino (string)
+	data_fine_volantino		-> DataFineVolantino (string)
+	data_estrazione			-> DataEstrazioneVolantino (string)
+					-> DataAggDb (data di aggiornamento del DB aaaa/mm/gg hh:mm:ss) indica la data in cui è stato aggiornato il record
+					-> Attivo (booleano) indica se il record è attualmente presente nei dati ricevuti che servono per aggiornare il db locale
+
+Esempio json DB LOCALE
+
+{
+    "Canvass": [
+        {
+            "Cod": "0000009",
+            "Ean": "8021719001104",
+            "Descrizione": "CONT.ALL.OTTIMO C/C 1 P.X4                        ",
+            "Prezzo": 0.42,
+            "Sconto": 10,
+            "Um": "PZ",
+            "Pz_um": 24,
+            "Iva": 22,
+            "Giacenza": 144,
+            "DbDataAgg": "2024-11-02 17:23:12",
+            "Attivo": true
+        },
+        {
+            "Cod": "0000016",
+            "Ean": "8717163617694",
+            "Descrizione": "CIF AMM. 750 ML BIANCO                            ",
+            "Prezzo": 1.5,
+            "Sconto": 0,
+            "Um": "PZ",
+            "Pz_um": 14,
+            "Iva": 22,
+            "Giacenza": 497,
+            "DbDataAgg": "2024-11-02 17:23:12",
+            "Attivo": false
+        }
+    ],
+    "Clienti": [
+        {
+            "CodiceAgente": "AG046",
+            "CodCliente": "10040",
+            "RagioneSociale": "NI HAO DI CHENG FENGLEI                 ",
+            "Indirizzo": "VIA      SUARDO 16",
+            "CAP": "24067",
+            "Città": "SARNICO             ",
+            "Provincia": "BG",
+            "Telefono": "",
+            "Telefono2": "               ",
+            "DataAgg": "20191224",
+            "DbDataAgg": "2024-11-02 17:23:36",
+            "Attivo": true
+        },
+        {
+            "CodiceAgente": "AG046",
+            "CodCliente": "10055",
+            "RagioneSociale": "EUROBAZAR DI FUAIZHEN                   ",
+            "Indirizzo": "VIA      FIAMME GIALLE 66",
+            "CAP": "38037",
+            "Città": "PREDAZZO            ",
+            "Provincia": "TN",
+            "Telefono": "",
+            "Telefono2": "               ",
+            "DataAgg": "20231220",
+            "DbDataAgg": "2024-11-02 17:23:36",
+            "Attivo": false
+        }
+    ],
+    "Destinatari": [
+        {
+            "CodiceAgente": "AG046",
+            "CodCliente": "10040",
+            "CodiceSede": "10040",
+            "RagioneSocialeSede": "NI HAO DI CHENG FENGLEI",
+            "Indirizzo": "VIA      SUARDO 16",
+            "CAP": "24067",
+            "Città": "SARNICO",
+            "Provincia": "BG",
+            "Telefono": "",
+            "Telefono2": "",
+            "DataAgg1": "20190101",
+            "ProvvVett": 500,
+            "DataAgg2": "20191224",
+            "DbDataAgg": "2024-11-02 17:23:37",
+            "Attivo": true
+        },
+        {
+            "CodiceAgente": "AG046",
+            "CodCliente": "10055",
+            "CodiceSede": "100550",
+            "RagioneSocialeSede": "EUROBAZAR DI FUAIZHEN",
+            "Indirizzo": "VIA      FIAMME GIALLE 66",
+            "CAP": "38037",
+            "Città": "PREDAZZO",
+            "Provincia": "TN",
+            "Telefono": "",
+            "Telefono2": "",
+            "DataAgg1": "20190101",
+            "ProvvVett": 632,
+            "DataAgg2": "20220712",
+            "DbDataAgg": "2024-11-02 17:23:37",
+            "Attivo": false
+        }
+    ],
+    "Ordini": [
+        {
+            "CodiceAgente": "AG046",
+            "CodCliente": "13435",
+            "RagioneSociale": "TENFA S.R.L.                            ",
+            "Cod.Listino": "202400018",
+            "Listino": "VOLANTINO TOP AGOSTO          ",
+            "Data Ordine": "20240821",
+            "Numero Ordine": "378525",
+            "Data Fattura": "20240823",
+            "N. Fattura": "48359",
+            "€ ivato ordine": "1141.11",
+            "€ ivato fattura": "852.01",
+            "Colli ordinati": "72",
+            "Colli Consegnati": "52",
+            "Stato ordine": "FATTURATO                                              ",
+            "DbDataAgg": "2024-10-20 19:50:32",
+            "Attivo": true
+        },
+        {
+            "CodiceAgente": "AG046",
+            "CodCliente": "13435",
+            "RagioneSociale": "TENFA S.R.L.                            ",
+            "Cod.Listino": "canvass",
+            "Listino": "                              ",
+            "Data Ordine": "20240821",
+            "Numero Ordine": "378526",
+            "Data Fattura": "20240823",
+            "N. Fattura": "48363",
+            "€ ivato ordine": "5557.06",
+            "€ ivato fattura": "5381.05",
+            "Colli ordinati": "289",
+            "Colli Consegnati": "273",
+            "Stato ordine": "FATTURATO                                              ",
+            "DbDataAgg": "2024-10-20 19:50:32",
+            "Attivo": false
+        }
+    ],
+    "Volantini_prezzi": [
+        {
+            "CodiceVolantino": "202400023",
+            "Cod": "0000036",
+            "Ean": "8006012361148       ",
+            "Descrizione": "",
+            "PrezzoVolantino": 25,
+            "Um": "PZ",
+            "Pz_um": 12,
+            "Iva": 22,
+            "Giacenza": 0,
+            "Sconto": 0,
+            "DbDataAgg": "2024-11-02 17:23:39",
+            "Attivo": true
+        },
+        {
+            "CodiceVolantino": "202400023",
+            "Cod": "0000608",
+            "Ean": "8008990001788       ",
+            "Descrizione": "ARIX SPUGNA BAGNO MASS. TONICA 178",
+            "PrezzoVolantino": 0.7,
+            "Um": "PZ",
+            "Pz_um": 12,
+            "Iva": 22,
+            "Giacenza": 268,
+            "Sconto": 0,
+            "DbDataAgg": "2024-11-02 17:23:39",
+            "Attivo": false
+        }
+    ],
+    "Volantini": [
+        {
+            "CodiceVolantino": "202400023",
+            "DescrizioneVolantino": "VOLANTINO NAZ OTTOBRE         ",
+            "DataInizioVolantino": 20241012,
+            "DataFineVolantino": 20241102,
+            "DataEstrazioneVolantino": 20241102,
+            "DbDataAgg": "2024-11-02 17:23:43",
+            "Attivo": true
+        },
+        {
+            "CodiceVolantino": "202400024",
+            "DescrizioneVolantino": "VOLANTINO TOP NOVEMBRE        ",
+            "DataInizioVolantino": 20241026,
+            "DataFineVolantino": 20241116,
+            "DataEstrazioneVolantino": 20241102,
+            "DbDataAgg": "2024-11-02 17:23:43",
+            "Attivo": false
+        }
+    ]
+}
+
+
+
+E' fondamentale che venga implementata una logica che eviti la duplicazione dei record nel Db locale. Se un record è presente nel db locale e anche nel json ricevuto i valori del db locale devono essere aggiornati con quelli presenti nel json ricevuto e il record settato come attivo.

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposito Contante</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Stile per il form */
+        form {
+            max-width: 700px; /* Lo sfondo del form è più largo dei campi */
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #e6ffe6; /* Verde tenue */
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #5cb85c;
+        }
+
+        form input,
+        form select,
+        form button {
+            max-width: 90%; /* Campi leggermente più piccoli dello sfondo */
+            width: 100%; /* Adattabilità mobile */
+            padding: 15px;
+            margin: 0 auto 20px auto; /* Centratura dei campi */
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+            display: block; /* Centrati rispetto al form */
+        }
+
+        form input:focus,
+        form select:focus {
+            border-color: #5cb85c;
+            outline: none;
+        }
+
+        form button {
+            background-color: #5cb85c;
+            color: white;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        form button:hover {
+            background-color: #4cae4c;
+        }
+
+        .dettaglio-tagli {
+            display: none;
+        }
+
+        .dettaglio-tagli.active {
+            display: block;
+        }
+    </style>
+    <script>
+        function toggleDettaglioTagli(value) {
+            const dettaglioTagli = document.querySelector('.dettaglio-tagli');
+            if (value === 'FCS') {
+                dettaglioTagli.classList.add('active');
+            } else {
+                dettaglioTagli.classList.remove('active');
+            }
+        }
+
+        // Imposta data e ora correnti
+        window.onload = function () {
+            const now = new Date();
+            const dateField = document.getElementById('data');
+            const formattedDate = now.toISOString().slice(0, 16); // yyyy-mm-ddThh:mm
+            dateField.value = formattedDate;
+        };
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Deposito Contante</h1>
+    </header>
+    <main>
+        <form action="../pagine/DepositoContante.php" method="POST">
+            <label for="operatore">Operatore</label>
+            <select id="operatore" name="operatore" required>
+                <option value="Alessandro">Alessandro</option>
+                <option value="Daniela" selected>Daniela</option>
+                <option value="Enrica">Enrica</option>
+                <option value="Luciana">Luciana</option>
+            </select>
+
+            <label for="data">Data e Ora</label>
+            <input type="datetime-local" id="data" name="data" required>
+
+            <label for="utente">Depositante</label>
+            <input type="text" id="utente" name="utente" placeholder="Inserisci il nome del depositante" required>
+
+            <label for="importo">Importo</label>
+            <input type="number" id="importo" name="importo" placeholder="Inserisci l'importo" required step="0.01">
+
+            <label for="causale">Causale</label>
+            <input type="text" id="causale" name="causale" placeholder="Inserisci la causale" required>
+
+            <label for="fondo">Fondo Cassa</label>
+            <select id="fondo" name="fondo" onchange="toggleDettaglioTagli(this.value)" required>
+                <option value="FCC" selected>Fondo Cassa Corrente</option>
+                <option value="FCS">Fondo Cassa Scorta</option>
+                <option value="FV">Fondi da Versare</option>
+                <option value="FA">Fondi Accantonati</option>
+                <option value="FCQ">Fondo Cassa Quadrature</option>
+            </select>
+
+            <div class="dettaglio-tagli">
+                <h3>Dettaglio Tagli</h3>
+                <label for="banconote500">Banconote da 500€</label>
+                <input type="number" id="banconote500" name="banconote500" min="0" value="0">
+                <label for="banconote200">Banconote da 200€</label>
+                <input type="number" id="banconote200" name="banconote200" min="0" value="0">
+                <label for="banconote100">Banconote da 100€</label>
+                <input type="number" id="banconote100" name="banconote100" min="0" value="0">
+                <label for="monete2">Monete da 2€</label>
+                <input type="number" id="monete2" name="monete2" min="0" value="0">
+                <label for="monete1">Monete da 1€</label>
+                <input type="number" id="monete1" name="monete1" min="0" value="0">
+            </div>
+
+            <button type="submit">Registra Deposito</button>
+        </form>
+    </main>
+</body>
+</html>

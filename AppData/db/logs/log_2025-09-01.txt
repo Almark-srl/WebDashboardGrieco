@@ -1,0 +1,440 @@
+[2025-09-01 08:21:01] File ricevuto: 20250901082058_AG046.json
+[2025-09-01 08:21:01] Data e ora di ricezione del JSON sorgente
+[2025-09-01 08:21:01] 
+[2025-09-01 08:21:01] ***** Inizio aggiornamento per file: 20250901082058_AG046.json *****
+[2025-09-01 08:21:01] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 08:21:01] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 08:21:01]  - Articoli: 0 record
+[2025-09-01 08:21:01]  - Canvass: 6562 record
+[2025-09-01 08:21:01]  - Clienti: 299 record
+[2025-09-01 08:21:01]  - DbStoreControl: 6 record
+[2025-09-01 08:21:01]  - Destinatari: 447 record
+[2025-09-01 08:21:01]  - Fornitori: 0 record
+[2025-09-01 08:21:01]  - OFF_LOG: 0 record
+[2025-09-01 08:21:01]  - Ordini: 297 record
+[2025-09-01 08:21:01]  - Ordini_d: 62 record
+[2025-09-01 08:21:01]  - Preordini_d: 0 record
+[2025-09-01 08:21:01]  - Preordini_t: 0 record
+[2025-09-01 08:21:01]  - Preresi_d: 0 record
+[2025-09-01 08:21:01]  - Preresi_t: 0 record
+[2025-09-01 08:21:01]  - Report: 0 record
+[2025-09-01 08:21:01]  - Resi_t: 0 record
+[2025-09-01 08:21:01]  - Volantini_r: 694 record
+[2025-09-01 08:21:01]  - Volantini_t: 2 record
+[2025-09-01 08:21:01] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 08:21:01]  - Canvass: 7883 record
+[2025-09-01 08:21:01]  - Clienti: 817 record
+[2025-09-01 08:21:01]  - Destinatari: 1266 record
+[2025-09-01 08:21:01]  - Ordini: 4003 record
+[2025-09-01 08:21:01]  - Volantini_prezzi: 9089 record
+[2025-09-01 08:21:01]  - Volantini: 28 record
+[2025-09-01 08:21:01] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 08:21:01] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:21:01] Elaborazione tabella Clienti: 299 record nel file JSON ricevuto
+[2025-09-01 08:21:01] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:21:01] Elaborazione tabella Destinatari: 447 record nel file JSON ricevuto
+[2025-09-01 08:21:01] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:21:01] Elaborazione tabella Ordini: 297 record nel file JSON ricevuto
+[2025-09-01 08:21:01] Tabella Ordini: 4003 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:21:01] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 08:21:01] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:21:01] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 08:21:01] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:21:01] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 08:21:01] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 08:21:01] Tabella Clienti: Totale record elaborati: 299, Record aggiunti: 0, Record aggiornati: 299, Record saltati: 0
+[2025-09-01 08:21:01] Tabella Destinatari: Totale record elaborati: 447, Record aggiunti: 0, Record aggiornati: 447, Record saltati: 0
+[2025-09-01 08:21:01] Tabella Ordini: Totale record elaborati: 297, Record aggiunti: 0, Record aggiornati: 297, Record saltati: 0
+[2025-09-01 08:21:01] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 08:21:01] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 08:21:01] Database JSON aggiornato.
+[2025-09-01 08:21:01] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 08:21:01] ***** Fine aggiornamento per file: 20250901082058_AG046.json *****
+[2025-09-01 08:21:01] 
+[2025-09-01 08:21:01] File originale eliminato: 20250901082058_AG046.json
+[2025-09-01 08:21:01] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 08:30:51] File ricevuto: 20250901083049_AG022.json
+[2025-09-01 08:30:51] Data e ora di ricezione del JSON sorgente
+[2025-09-01 08:30:51] 
+[2025-09-01 08:30:51] ***** Inizio aggiornamento per file: 20250901083049_AG022.json *****
+[2025-09-01 08:30:51] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 08:30:51] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 08:30:51]  - Articoli: 0 record
+[2025-09-01 08:30:51]  - Canvass: 6562 record
+[2025-09-01 08:30:51]  - Clienti: 524 record
+[2025-09-01 08:30:51]  - DbStoreControl: 6 record
+[2025-09-01 08:30:51]  - Destinatari: 829 record
+[2025-09-01 08:30:51]  - Fornitori: 0 record
+[2025-09-01 08:30:51]  - OFF_LOG: 0 record
+[2025-09-01 08:30:51]  - Ordini: 239 record
+[2025-09-01 08:30:51]  - Ordini_d: 62 record
+[2025-09-01 08:30:51]  - Preordini_d: 0 record
+[2025-09-01 08:30:51]  - Preordini_t: 0 record
+[2025-09-01 08:30:51]  - Preresi_d: 0 record
+[2025-09-01 08:30:51]  - Preresi_t: 0 record
+[2025-09-01 08:30:51]  - Report: 0 record
+[2025-09-01 08:30:51]  - Resi_t: 0 record
+[2025-09-01 08:30:51]  - Volantini_r: 694 record
+[2025-09-01 08:30:51]  - Volantini_t: 2 record
+[2025-09-01 08:30:51] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 08:30:51]  - Canvass: 7883 record
+[2025-09-01 08:30:51]  - Clienti: 817 record
+[2025-09-01 08:30:51]  - Destinatari: 1266 record
+[2025-09-01 08:30:51]  - Ordini: 4003 record
+[2025-09-01 08:30:51]  - Volantini_prezzi: 9089 record
+[2025-09-01 08:30:51]  - Volantini: 28 record
+[2025-09-01 08:30:51] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 08:30:51] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:30:51] Elaborazione tabella Clienti: 524 record nel file JSON ricevuto
+[2025-09-01 08:30:51] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:30:51] Elaborazione tabella Destinatari: 829 record nel file JSON ricevuto
+[2025-09-01 08:30:51] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:30:51] Elaborazione tabella Ordini: 239 record nel file JSON ricevuto
+[2025-09-01 08:30:51] Tabella Ordini: 4003 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:30:51] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 08:30:51] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:30:51] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 08:30:51] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 08:30:51] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 08:30:51] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 08:30:51] Tabella Clienti: Totale record elaborati: 524, Record aggiunti: 0, Record aggiornati: 524, Record saltati: 0
+[2025-09-01 08:30:51] Tabella Destinatari: Totale record elaborati: 829, Record aggiunti: 0, Record aggiornati: 829, Record saltati: 0
+[2025-09-01 08:30:51] Tabella Ordini: Totale record elaborati: 239, Record aggiunti: 3, Record aggiornati: 236, Record saltati: 0
+[2025-09-01 08:30:51] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 08:30:51] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 08:30:51] Database JSON aggiornato.
+[2025-09-01 08:30:51] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 08:30:51] ***** Fine aggiornamento per file: 20250901083049_AG022.json *****
+[2025-09-01 08:30:51] 
+[2025-09-01 08:30:51] File originale eliminato: 20250901083049_AG022.json
+[2025-09-01 08:30:51] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 13:50:57] File ricevuto: 20250901135055_AG046.json
+[2025-09-01 13:50:57] Data e ora di ricezione del JSON sorgente
+[2025-09-01 13:50:57] 
+[2025-09-01 13:50:57] ***** Inizio aggiornamento per file: 20250901135055_AG046.json *****
+[2025-09-01 13:50:57] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 13:50:57] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 13:50:57]  - Articoli: 0 record
+[2025-09-01 13:50:57]  - Canvass: 6562 record
+[2025-09-01 13:50:57]  - Clienti: 299 record
+[2025-09-01 13:50:57]  - DbStoreControl: 6 record
+[2025-09-01 13:50:57]  - Destinatari: 447 record
+[2025-09-01 13:50:57]  - Fornitori: 0 record
+[2025-09-01 13:50:57]  - OFF_LOG: 0 record
+[2025-09-01 13:50:57]  - Ordini: 297 record
+[2025-09-01 13:50:57]  - Ordini_d: 62 record
+[2025-09-01 13:50:58]  - Preordini_d: 0 record
+[2025-09-01 13:50:58]  - Preordini_t: 0 record
+[2025-09-01 13:50:58]  - Preresi_d: 0 record
+[2025-09-01 13:50:58]  - Preresi_t: 0 record
+[2025-09-01 13:50:58]  - Report: 0 record
+[2025-09-01 13:50:58]  - Resi_t: 0 record
+[2025-09-01 13:50:58]  - Volantini_r: 694 record
+[2025-09-01 13:50:58]  - Volantini_t: 2 record
+[2025-09-01 13:50:58] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 13:50:58]  - Canvass: 7883 record
+[2025-09-01 13:50:58]  - Clienti: 817 record
+[2025-09-01 13:50:58]  - Destinatari: 1266 record
+[2025-09-01 13:50:58]  - Ordini: 4006 record
+[2025-09-01 13:50:58]  - Volantini_prezzi: 9089 record
+[2025-09-01 13:50:58]  - Volantini: 28 record
+[2025-09-01 13:50:58] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 13:50:58] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:50:58] Elaborazione tabella Clienti: 299 record nel file JSON ricevuto
+[2025-09-01 13:50:58] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:50:58] Elaborazione tabella Destinatari: 447 record nel file JSON ricevuto
+[2025-09-01 13:50:58] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:50:58] Elaborazione tabella Ordini: 297 record nel file JSON ricevuto
+[2025-09-01 13:50:58] Tabella Ordini: 4006 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:50:58] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 13:50:58] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:50:58] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 13:50:58] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:50:58] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 13:50:58] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 13:50:58] Tabella Clienti: Totale record elaborati: 299, Record aggiunti: 0, Record aggiornati: 299, Record saltati: 0
+[2025-09-01 13:50:58] Tabella Destinatari: Totale record elaborati: 447, Record aggiunti: 0, Record aggiornati: 447, Record saltati: 0
+[2025-09-01 13:50:58] Tabella Ordini: Totale record elaborati: 297, Record aggiunti: 0, Record aggiornati: 297, Record saltati: 0
+[2025-09-01 13:50:58] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 13:50:58] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 13:50:58] Database JSON aggiornato.
+[2025-09-01 13:50:58] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 13:50:58] ***** Fine aggiornamento per file: 20250901135055_AG046.json *****
+[2025-09-01 13:50:58] 
+[2025-09-01 13:50:58] File originale eliminato: 20250901135055_AG046.json
+[2025-09-01 13:50:58] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 13:55:53] File ricevuto: 20250901135551_AG022.json
+[2025-09-01 13:55:53] Data e ora di ricezione del JSON sorgente
+[2025-09-01 13:55:53] 
+[2025-09-01 13:55:53] ***** Inizio aggiornamento per file: 20250901135551_AG022.json *****
+[2025-09-01 13:55:53] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 13:55:53] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 13:55:53]  - Articoli: 0 record
+[2025-09-01 13:55:53]  - Canvass: 6562 record
+[2025-09-01 13:55:53]  - Clienti: 524 record
+[2025-09-01 13:55:53]  - DbStoreControl: 6 record
+[2025-09-01 13:55:53]  - Destinatari: 829 record
+[2025-09-01 13:55:53]  - Fornitori: 0 record
+[2025-09-01 13:55:53]  - OFF_LOG: 0 record
+[2025-09-01 13:55:53]  - Ordini: 239 record
+[2025-09-01 13:55:53]  - Ordini_d: 62 record
+[2025-09-01 13:55:53]  - Preordini_d: 0 record
+[2025-09-01 13:55:53]  - Preordini_t: 0 record
+[2025-09-01 13:55:53]  - Preresi_d: 0 record
+[2025-09-01 13:55:53]  - Preresi_t: 0 record
+[2025-09-01 13:55:53]  - Report: 0 record
+[2025-09-01 13:55:53]  - Resi_t: 0 record
+[2025-09-01 13:55:53]  - Volantini_r: 694 record
+[2025-09-01 13:55:53]  - Volantini_t: 2 record
+[2025-09-01 13:55:53] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 13:55:53]  - Canvass: 7883 record
+[2025-09-01 13:55:54]  - Clienti: 817 record
+[2025-09-01 13:55:54]  - Destinatari: 1266 record
+[2025-09-01 13:55:54]  - Ordini: 4006 record
+[2025-09-01 13:55:54]  - Volantini_prezzi: 9089 record
+[2025-09-01 13:55:54]  - Volantini: 28 record
+[2025-09-01 13:55:54] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 13:55:54] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:55:54] Elaborazione tabella Clienti: 524 record nel file JSON ricevuto
+[2025-09-01 13:55:54] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:55:54] Elaborazione tabella Destinatari: 829 record nel file JSON ricevuto
+[2025-09-01 13:55:54] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:55:54] Elaborazione tabella Ordini: 239 record nel file JSON ricevuto
+[2025-09-01 13:55:54] Tabella Ordini: 4006 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:55:54] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 13:55:54] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:55:54] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 13:55:54] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 13:55:54] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 13:55:54] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 13:55:54] Tabella Clienti: Totale record elaborati: 524, Record aggiunti: 0, Record aggiornati: 524, Record saltati: 0
+[2025-09-01 13:55:54] Tabella Destinatari: Totale record elaborati: 829, Record aggiunti: 0, Record aggiornati: 829, Record saltati: 0
+[2025-09-01 13:55:54] Tabella Ordini: Totale record elaborati: 239, Record aggiunti: 0, Record aggiornati: 239, Record saltati: 0
+[2025-09-01 13:55:54] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 13:55:54] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 13:55:54] Database JSON aggiornato.
+[2025-09-01 13:55:54] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 13:55:54] ***** Fine aggiornamento per file: 20250901135551_AG022.json *****
+[2025-09-01 13:55:54] 
+[2025-09-01 13:55:54] File originale eliminato: 20250901135551_AG022.json
+[2025-09-01 13:55:54] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 15:50:58] File ricevuto: 20250901155055_AG046.json
+[2025-09-01 15:50:58] Data e ora di ricezione del JSON sorgente
+[2025-09-01 15:50:58] 
+[2025-09-01 15:50:58] ***** Inizio aggiornamento per file: 20250901155055_AG046.json *****
+[2025-09-01 15:50:58] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 15:50:58] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 15:50:58]  - Articoli: 0 record
+[2025-09-01 15:50:58]  - Canvass: 6562 record
+[2025-09-01 15:50:58]  - Clienti: 299 record
+[2025-09-01 15:50:58]  - DbStoreControl: 6 record
+[2025-09-01 15:50:58]  - Destinatari: 447 record
+[2025-09-01 15:50:58]  - Fornitori: 0 record
+[2025-09-01 15:50:58]  - OFF_LOG: 0 record
+[2025-09-01 15:50:58]  - Ordini: 297 record
+[2025-09-01 15:50:58]  - Ordini_d: 62 record
+[2025-09-01 15:50:58]  - Preordini_d: 0 record
+[2025-09-01 15:50:58]  - Preordini_t: 0 record
+[2025-09-01 15:50:58]  - Preresi_d: 0 record
+[2025-09-01 15:50:58]  - Preresi_t: 0 record
+[2025-09-01 15:50:58]  - Report: 0 record
+[2025-09-01 15:50:58]  - Resi_t: 0 record
+[2025-09-01 15:50:58]  - Volantini_r: 694 record
+[2025-09-01 15:50:58]  - Volantini_t: 2 record
+[2025-09-01 15:50:58] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 15:50:58]  - Canvass: 7883 record
+[2025-09-01 15:50:58]  - Clienti: 817 record
+[2025-09-01 15:50:58]  - Destinatari: 1266 record
+[2025-09-01 15:50:58]  - Ordini: 4006 record
+[2025-09-01 15:50:58]  - Volantini_prezzi: 9089 record
+[2025-09-01 15:50:58]  - Volantini: 28 record
+[2025-09-01 15:50:58] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 15:50:58] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:50:58] Elaborazione tabella Clienti: 299 record nel file JSON ricevuto
+[2025-09-01 15:50:58] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:50:58] Elaborazione tabella Destinatari: 447 record nel file JSON ricevuto
+[2025-09-01 15:50:58] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:50:58] Elaborazione tabella Ordini: 297 record nel file JSON ricevuto
+[2025-09-01 15:50:58] Tabella Ordini: 4006 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:50:58] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 15:50:58] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:50:58] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 15:50:58] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:50:58] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 15:50:58] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 15:50:58] Tabella Clienti: Totale record elaborati: 299, Record aggiunti: 0, Record aggiornati: 299, Record saltati: 0
+[2025-09-01 15:50:58] Tabella Destinatari: Totale record elaborati: 447, Record aggiunti: 0, Record aggiornati: 447, Record saltati: 0
+[2025-09-01 15:50:58] Tabella Ordini: Totale record elaborati: 297, Record aggiunti: 0, Record aggiornati: 297, Record saltati: 0
+[2025-09-01 15:50:58] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 15:50:58] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 15:50:58] Database JSON aggiornato.
+[2025-09-01 15:50:58] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 15:50:58] ***** Fine aggiornamento per file: 20250901155055_AG046.json *****
+[2025-09-01 15:50:58] 
+[2025-09-01 15:50:58] File originale eliminato: 20250901155055_AG046.json
+[2025-09-01 15:50:58] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 15:55:53] File ricevuto: 20250901155551_AG022.json
+[2025-09-01 15:55:53] Data e ora di ricezione del JSON sorgente
+[2025-09-01 15:55:53] 
+[2025-09-01 15:55:53] ***** Inizio aggiornamento per file: 20250901155551_AG022.json *****
+[2025-09-01 15:55:53] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 15:55:53] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 15:55:53]  - Articoli: 0 record
+[2025-09-01 15:55:53]  - Canvass: 6562 record
+[2025-09-01 15:55:53]  - Clienti: 524 record
+[2025-09-01 15:55:53]  - DbStoreControl: 6 record
+[2025-09-01 15:55:53]  - Destinatari: 829 record
+[2025-09-01 15:55:53]  - Fornitori: 0 record
+[2025-09-01 15:55:53]  - OFF_LOG: 0 record
+[2025-09-01 15:55:53]  - Ordini: 239 record
+[2025-09-01 15:55:53]  - Ordini_d: 62 record
+[2025-09-01 15:55:53]  - Preordini_d: 0 record
+[2025-09-01 15:55:53]  - Preordini_t: 0 record
+[2025-09-01 15:55:53]  - Preresi_d: 0 record
+[2025-09-01 15:55:53]  - Preresi_t: 0 record
+[2025-09-01 15:55:53]  - Report: 0 record
+[2025-09-01 15:55:53]  - Resi_t: 0 record
+[2025-09-01 15:55:53]  - Volantini_r: 694 record
+[2025-09-01 15:55:53]  - Volantini_t: 2 record
+[2025-09-01 15:55:54] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 15:55:54]  - Canvass: 7883 record
+[2025-09-01 15:55:54]  - Clienti: 817 record
+[2025-09-01 15:55:54]  - Destinatari: 1266 record
+[2025-09-01 15:55:54]  - Ordini: 4006 record
+[2025-09-01 15:55:54]  - Volantini_prezzi: 9089 record
+[2025-09-01 15:55:54]  - Volantini: 28 record
+[2025-09-01 15:55:54] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 15:55:54] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:55:54] Elaborazione tabella Clienti: 524 record nel file JSON ricevuto
+[2025-09-01 15:55:54] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:55:54] Elaborazione tabella Destinatari: 829 record nel file JSON ricevuto
+[2025-09-01 15:55:54] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:55:54] Elaborazione tabella Ordini: 239 record nel file JSON ricevuto
+[2025-09-01 15:55:54] Tabella Ordini: 4006 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:55:54] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 15:55:54] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:55:54] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 15:55:54] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 15:55:54] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 15:55:54] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 15:55:54] Tabella Clienti: Totale record elaborati: 524, Record aggiunti: 0, Record aggiornati: 524, Record saltati: 0
+[2025-09-01 15:55:54] Tabella Destinatari: Totale record elaborati: 829, Record aggiunti: 0, Record aggiornati: 829, Record saltati: 0
+[2025-09-01 15:55:54] Tabella Ordini: Totale record elaborati: 239, Record aggiunti: 0, Record aggiornati: 239, Record saltati: 0
+[2025-09-01 15:55:54] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 15:55:54] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 15:55:54] Database JSON aggiornato.
+[2025-09-01 15:55:54] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 15:55:54] ***** Fine aggiornamento per file: 20250901155551_AG022.json *****
+[2025-09-01 15:55:54] 
+[2025-09-01 15:55:54] File originale eliminato: 20250901155551_AG022.json
+[2025-09-01 15:55:54] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 19:50:55] File ricevuto: 20250901195053_AG046.json
+[2025-09-01 19:50:55] Data e ora di ricezione del JSON sorgente
+[2025-09-01 19:50:55] 
+[2025-09-01 19:50:55] ***** Inizio aggiornamento per file: 20250901195053_AG046.json *****
+[2025-09-01 19:50:55] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 19:50:55] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 19:50:55]  - Articoli: 0 record
+[2025-09-01 19:50:55]  - Canvass: 6562 record
+[2025-09-01 19:50:55]  - Clienti: 299 record
+[2025-09-01 19:50:55]  - DbStoreControl: 6 record
+[2025-09-01 19:50:55]  - Destinatari: 447 record
+[2025-09-01 19:50:55]  - Fornitori: 0 record
+[2025-09-01 19:50:55]  - OFF_LOG: 0 record
+[2025-09-01 19:50:55]  - Ordini: 297 record
+[2025-09-01 19:50:55]  - Ordini_d: 62 record
+[2025-09-01 19:50:55]  - Preordini_d: 0 record
+[2025-09-01 19:50:55]  - Preordini_t: 0 record
+[2025-09-01 19:50:55]  - Preresi_d: 0 record
+[2025-09-01 19:50:55]  - Preresi_t: 0 record
+[2025-09-01 19:50:55]  - Report: 0 record
+[2025-09-01 19:50:55]  - Resi_t: 0 record
+[2025-09-01 19:50:55]  - Volantini_r: 694 record
+[2025-09-01 19:50:55]  - Volantini_t: 2 record
+[2025-09-01 19:50:55] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 19:50:55]  - Canvass: 7883 record
+[2025-09-01 19:50:55]  - Clienti: 817 record
+[2025-09-01 19:50:55]  - Destinatari: 1266 record
+[2025-09-01 19:50:55]  - Ordini: 4006 record
+[2025-09-01 19:50:55]  - Volantini_prezzi: 9089 record
+[2025-09-01 19:50:55]  - Volantini: 28 record
+[2025-09-01 19:50:55] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 19:50:55] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:50:56] Elaborazione tabella Clienti: 299 record nel file JSON ricevuto
+[2025-09-01 19:50:56] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:50:56] Elaborazione tabella Destinatari: 447 record nel file JSON ricevuto
+[2025-09-01 19:50:56] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:50:56] Elaborazione tabella Ordini: 297 record nel file JSON ricevuto
+[2025-09-01 19:50:56] Tabella Ordini: 4006 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:50:56] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 19:50:56] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:50:56] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 19:50:56] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:50:56] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 19:50:56] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 19:50:56] Tabella Clienti: Totale record elaborati: 299, Record aggiunti: 0, Record aggiornati: 299, Record saltati: 0
+[2025-09-01 19:50:56] Tabella Destinatari: Totale record elaborati: 447, Record aggiunti: 0, Record aggiornati: 447, Record saltati: 0
+[2025-09-01 19:50:56] Tabella Ordini: Totale record elaborati: 297, Record aggiunti: 0, Record aggiornati: 297, Record saltati: 0
+[2025-09-01 19:50:56] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 19:50:56] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 19:50:56] Database JSON aggiornato.
+[2025-09-01 19:50:56] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 19:50:56] ***** Fine aggiornamento per file: 20250901195053_AG046.json *****
+[2025-09-01 19:50:56] 
+[2025-09-01 19:50:56] File originale eliminato: 20250901195053_AG046.json
+[2025-09-01 19:50:56] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
+[2025-09-01 19:55:51] File ricevuto: 20250901195549_AG022.json
+[2025-09-01 19:55:51] Data e ora di ricezione del JSON sorgente
+[2025-09-01 19:55:51] 
+[2025-09-01 19:55:51] ***** Inizio aggiornamento per file: 20250901195549_AG022.json *****
+[2025-09-01 19:55:51] Data e ora di inizio delle operazioni di update del database locale
+[2025-09-01 19:55:52] Tabelle presenti nel file JSON ricevuto e numero di record:
+[2025-09-01 19:55:52]  - Articoli: 0 record
+[2025-09-01 19:55:52]  - Canvass: 6562 record
+[2025-09-01 19:55:52]  - Clienti: 524 record
+[2025-09-01 19:55:52]  - DbStoreControl: 6 record
+[2025-09-01 19:55:52]  - Destinatari: 829 record
+[2025-09-01 19:55:52]  - Fornitori: 0 record
+[2025-09-01 19:55:52]  - OFF_LOG: 0 record
+[2025-09-01 19:55:52]  - Ordini: 239 record
+[2025-09-01 19:55:52]  - Ordini_d: 62 record
+[2025-09-01 19:55:52]  - Preordini_d: 0 record
+[2025-09-01 19:55:52]  - Preordini_t: 0 record
+[2025-09-01 19:55:52]  - Preresi_d: 0 record
+[2025-09-01 19:55:52]  - Preresi_t: 0 record
+[2025-09-01 19:55:52]  - Report: 0 record
+[2025-09-01 19:55:52]  - Resi_t: 0 record
+[2025-09-01 19:55:52]  - Volantini_r: 694 record
+[2025-09-01 19:55:52]  - Volantini_t: 2 record
+[2025-09-01 19:55:52] Tabelle presenti nel database locale e numero di record:
+[2025-09-01 19:55:52]  - Canvass: 7883 record
+[2025-09-01 19:55:52]  - Clienti: 817 record
+[2025-09-01 19:55:52]  - Destinatari: 1266 record
+[2025-09-01 19:55:52]  - Ordini: 4006 record
+[2025-09-01 19:55:52]  - Volantini_prezzi: 9089 record
+[2025-09-01 19:55:52]  - Volantini: 28 record
+[2025-09-01 19:55:52] Elaborazione tabella Canvass: 6562 record nel file JSON ricevuto
+[2025-09-01 19:55:52] Tabella Canvass: 7883 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:55:52] Elaborazione tabella Clienti: 524 record nel file JSON ricevuto
+[2025-09-01 19:55:52] Tabella Clienti: 817 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:55:52] Elaborazione tabella Destinatari: 829 record nel file JSON ricevuto
+[2025-09-01 19:55:52] Tabella Destinatari: 1266 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:55:52] Elaborazione tabella Ordini: 239 record nel file JSON ricevuto
+[2025-09-01 19:55:52] Tabella Ordini: 4006 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:55:52] Elaborazione tabella Volantini_prezzi: 694 record nel file JSON ricevuto
+[2025-09-01 19:55:52] Tabella Volantini_prezzi: 9089 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:55:52] Elaborazione tabella Volantini: 2 record nel file JSON ricevuto
+[2025-09-01 19:55:52] Tabella Volantini: 28 record presenti nel database locale prima dell'aggiornamento
+[2025-09-01 19:55:52] Tabelle ignorate perché non presenti nello schema: Articoli, DbStoreControl, Fornitori, OFF_LOG, Ordini_d, Preordini_d, Preordini_t, Preresi_d, Preresi_t, Report, Resi_t
+[2025-09-01 19:55:52] Tabella Canvass: Totale record elaborati: 6562, Record aggiunti: 0, Record aggiornati: 6562, Record saltati: 0
+[2025-09-01 19:55:52] Tabella Clienti: Totale record elaborati: 524, Record aggiunti: 0, Record aggiornati: 524, Record saltati: 0
+[2025-09-01 19:55:52] Tabella Destinatari: Totale record elaborati: 829, Record aggiunti: 0, Record aggiornati: 829, Record saltati: 0
+[2025-09-01 19:55:52] Tabella Ordini: Totale record elaborati: 239, Record aggiunti: 0, Record aggiornati: 239, Record saltati: 0
+[2025-09-01 19:55:52] Tabella Volantini_prezzi: Totale record elaborati: 694, Record aggiunti: 0, Record aggiornati: 694, Record saltati: 0
+[2025-09-01 19:55:52] Tabella Volantini: Totale record elaborati: 2, Record aggiunti: 0, Record aggiornati: 2, Record saltati: 0
+[2025-09-01 19:55:52] Database JSON aggiornato.
+[2025-09-01 19:55:52] Data e ora di fine delle operazioni di update del database locale
+[2025-09-01 19:55:52] ***** Fine aggiornamento per file: 20250901195549_AG022.json *****
+[2025-09-01 19:55:52] 
+[2025-09-01 19:55:52] File originale eliminato: 20250901195549_AG022.json
+[2025-09-01 19:55:52] Data e ora di termine delle operazioni e di cancellazione del file ricevuto
