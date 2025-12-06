@@ -1,7 +1,0 @@
-8050713232177;Trovato senza foto
-8050713239848;Trovato senza foto
-8050713239831;Errore nell'elaborazione
-8002185044970;Trovato senza foto
-8033564685774;Errore nell'elaborazione
-8033564683299;Trovato senza foto
-8033564683268;Trovato senza foto
